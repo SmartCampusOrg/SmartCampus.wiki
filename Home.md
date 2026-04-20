@@ -1,3 +1,1 @@
-Welcome to the SmartCampus wiki!
-# test
-# test# 
+Witaj w projekcie Smart Campus!
