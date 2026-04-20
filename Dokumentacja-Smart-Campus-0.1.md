@@ -1,15 +1,15 @@
-# Dokumentacja projektu Smart Campus - worowadzenie
+# Dokumentacja projektu Smart Campus - wprowadzenie
 Na tej stronie znajduje się dokumentacja do projektu Smart Campus.
 
 Ostatnia aktualizacja: 20.04.2026
 
 # Autorzy dokumentacji
-* Bartek
+* @Bartlas05
 
 # Technologie
 ## React
 
-<img width="64" height="64" alt="pngegg" src="https://github.com/user-attachments/assets/2849785d-f089-4f36-94d9-f37c442cb827" />
+<img width="64" height="64" alt="React logo" src="https://github.com/user-attachments/assets/2849785d-f089-4f36-94d9-f37c442cb827" />
 
 [Strona React](https://react.dev/)
 
