@@ -3,7 +3,7 @@ Na tej stronie znajduje się dokumentacja do projektu Smart Campus.
 
 Ostatnia aktualizacja: 20.04.2026
 
-# Autorzy dokumentacji
+# Redaktorzy dokumentacji
 * @Bartlas05
 
 # Technologie
