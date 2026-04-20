@@ -19,7 +19,7 @@ W projekcie wykorzystano bibliotekę React do budowy nowoczesnego i dynamicznego
 
 React umożliwia tworzenie aplikacji w oparciu o komponenty, co pozwala na podział interfejsu na mniejsze, niezależne części. Dzięki temu kod jest bardziej czytelny, łatwiejszy w utrzymaniu oraz prostszy do rozwijania w przyszłości.
 
-W projekcie React odpowiada za:
+### W projekcie React odpowiada za:
 
 * renderowanie widoków aplikacji (np. podstrony, komponenty UI),
 * zarządzanie stanem aplikacji (np. dane użytkownika, interakcje),
