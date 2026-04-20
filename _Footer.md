@@ -1,1 +1,1 @@
-test
+Smart Campus 2025-2026
