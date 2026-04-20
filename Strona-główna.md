@@ -15,7 +15,7 @@ Główne założenia projektu:
 
 Aplikacja ma być intuicyjna, szybka i dostosowana do realnych potrzeb studentów. 
 
-#Założyciele projektu Smart Campus
+# Założyciele projektu Smart Campus
 
-#Opiekun projektu
+# Opiekun projektu
 Opiekunem projektu jest Koło Naukowe Informatyki Stosowanej PANSIM Ciechanów.
