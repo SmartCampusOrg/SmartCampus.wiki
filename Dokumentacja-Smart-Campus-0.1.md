@@ -27,3 +27,35 @@ W projekcie React odpowiada za:
 * integrację z innymi modułami aplikacji (np. API, logika biznesowa).
 
 Dzięki zastosowaniu Reacta aplikacja działa płynnie, a interakcje użytkownika są szybkie i responsywne.
+
+## Vite
+
+<img width="64" height="64" alt="Vite logo" src="https://github.com/user-attachments/assets/07f20746-d79b-4ac3-a6f2-df9f55d0370a" />
+
+[Strona Vite](https://vite.dev/)
+
+### Zastosowanie w projekcie
+W projekcie Smart Campus wykorzystano narzędzie Vite jako główne środowisko do budowania i uruchamiania aplikacji frontendowej.
+
+Vite to nowoczesny bundler i dev server, który znacząco przyspiesza pracę nad aplikacją dzięki natychmiastowemu uruchamianiu projektu oraz bardzo szybkiemu odświeżaniu zmian w kodzie (Hot Module Replacement).
+
+### Dlaczego Vite?
+
+**Wybór Vite wynika z kilku kluczowych zalet:**
+
+* Błyskawiczne uruchamianie projektu – brak długiego buildowania na start
+* Hot Reload (HMR) – zmiany w kodzie widoczne od razu bez przeładowania strony
+* Lekka i szybka konfiguracja – mniej „kombinowania” niż przy starszych narzędziach
+* Nowoczesne podejście – wykorzystuje natywne moduły ES (ESM)
+
+**W Smart Campus Vite odpowiada za:**
+
+* uruchamianie lokalnego środowiska developerskiego
+* bundlowanie plików aplikacji (JS, CSS, assets)
+* optymalizację kodu do wersji produkcyjnej
+* obsługę frameworka React
+
+
+
+
+
