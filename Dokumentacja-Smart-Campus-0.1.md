@@ -4,7 +4,7 @@ Na tej stronie znajduje się dokumentacja do projektu Smart Campus.
 Ostatnia aktualizacja: 20.04.2026
 
 # Autorzy dokumentacji
-* @AzOr45
+* Bartek
 
 # Technologie
 ## React
