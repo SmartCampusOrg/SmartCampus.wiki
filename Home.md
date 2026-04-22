@@ -1,1 +1,1 @@
-Welcome to the SmartCampus wiki!
+Witaj na SmartCampus wiki!
