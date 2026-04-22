@@ -55,6 +55,7 @@ Vite to nowoczesny bundler i dev server, który znacząco przyspiesza pracę nad
 * optymalizację kodu do wersji produkcyjnej
 * obsługę frameworka React
 
+# Templatka Release
 
 
 
