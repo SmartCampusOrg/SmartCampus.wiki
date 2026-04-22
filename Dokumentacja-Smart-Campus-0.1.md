@@ -57,6 +57,27 @@ Vite to nowoczesny bundler i dev server, który znacząco przyspiesza pracę nad
 
 # Templatka Release
 
+Przy wepełnianiu [Release](https://github.com/SmartCampusOrg/SmartCampus/releases) korzystamy z następującej templatki:
+>---
+># Smart Campus v0.1 
+>![Version](https://img.shields.io/badge/Wersja-v0.1-blue) ![Channel](https://img.shields.io/badge/Kanał-stable-green) ![Release Date](https://img.shields.io/badge/Data_wydania------lightgrey)
+>---
+>
+>## Co nowego
+>
+>- 
+>
+>---
 
+## Kod templatki
+```md
+# Smart Campus vx.y.z 
+![Version](https://img.shields.io/badge/Wersja-vX.Y.Z-blue) ![Channel](https://img.shields.io/badge/Kanał-stable-green) ![Release Date](https://img.shields.io/badge/Data_wydania------lightgrey)
+---
+
+## Co nowego
+
+- pierwsza zmiana
+```
 
 
