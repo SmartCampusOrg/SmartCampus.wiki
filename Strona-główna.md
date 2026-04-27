@@ -1,4 +1,13 @@
 # Witaj w projekcie Smart Campus!
+
+### Operacyjność projektu 
+SmartCampusWeb 
+[![Netlify Status](https://api.netlify.com/api/v1/badges/9466de94-53d5-457d-a73a-3177e3c60c89/deploy-status)](https://app.netlify.com/projects/smartcampusweb/deploys)
+
+SmartCampusWeb Beta
+[![Netlify Status](https://api.netlify.com/api/v1/badges/41205d20-6ee2-4ad1-b9c0-f5daf64f22e1/deploy-status)](https://app.netlify.com/projects/smartcampusweb-beta/deploys)
+
+---
 **Smart Campus** to nowoczesna aplikacja tworzona z myślą o studentach, którzy chcą mieć wszystko związane z uczelnią w jednym miejscu. Projekt skupia się na uproszczeniu codziennego życia akademickiego – od organizacji zajęć po szybki dostęp do najważniejszych informacji.
 
 Celem aplikacji jest ograniczenie chaosu informacyjnego i zastąpienie wielu rozproszonych narzędzi jednym spójnym systemem. Dzięki temu student nie musi już przeskakiwać między różnymi platformami, żeby sprawdzić plan, ogłoszenia czy wydarzenia.
