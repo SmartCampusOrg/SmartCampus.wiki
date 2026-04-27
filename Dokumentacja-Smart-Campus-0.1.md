@@ -116,3 +116,68 @@ function App() {
   )
 }
 ```
+
+## Dodawanie ikonek do projektu
+
+W pliku __src/global/icons/fontsAwesomeExport.js__ znajduje się logika odpowiedzialna za importowanie ikonek z biblioteki i eksportowanie ich do projektu. 
+
+Zawartość pliku:
+
+```js
+import { faUser, faDog } from '@fortawesome/free-solid-svg-icons'
+import { faTwitter } from '@fortawesome/free-brands-svg-icons'
+
+export {
+  faUser,
+  faDog,
+  faTwitter
+}
+```
+## Używanie pojedyńczo eksportowanych ikonek
+
+Importowanie ikon w komponencie
+
+```js
+import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
+import { faUser, faDog, faTwitter } from '../global/icons'
+```
+
+Użycie ich na stronie:
+
+```jsx
+function Panel() {
+  return (
+    <div>
+      <FontAwesomeIcon icon={faUser} className="icon" spin />
+
+      <FontAwesomeIcon
+        icon={faDog}
+        style={{ color: "rgb(177, 151, 252)" }}
+        shake
+      />
+
+      <FontAwesomeIcon
+        icon={faTwitter}
+        style={{ color: "rgb(10, 183, 246)" }}
+      />
+    </div>
+  )
+}
+```
+
+## Importowanie wszystkich ikonek jako obiekt
+
+Import:
+
+```js
+import * as Icons from '../global/icons'
+```
+
+Użycie:
+
+```js
+<FontAwesomeIcon icon={Icons.faUser} />
+<FontAwesomeIcon icon={Icons.faDog} />
+<FontAwesomeIcon icon={Icons.faTwitter} />
+```
+
