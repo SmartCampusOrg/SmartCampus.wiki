@@ -80,4 +80,15 @@ Przy wepełnianiu [Release](https://github.com/SmartCampusOrg/SmartCampus/releas
 - pierwsza zmiana
 ```
 
+# Font Awesome
+
+W projekcie Smart Campus korzystamy z [Font Awesome](https://fontawesome.com/)
+
+## Instalowanie pakietów w projekcie przez NPM
+
+1. Otwórz w terminalu folder, w którym znajduje się projekt.
+2. Wpisz następujące polecenie, aby zainstalować wszystkie wymagane zależności Font Awesome:
+
+```bash
+npm install @fortawesome/fontawesome-svg-core @fortawesome/free-solid-svg-icons @fortawesome/free-regular-svg-icons @fortawesome/free-brands-svg-icons @fortawesome/react-fontawesome
 
