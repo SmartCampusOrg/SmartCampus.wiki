@@ -1,7 +1,7 @@
 # Dokumentacja projektu Smart Campus - wprowadzenie
 Na tej stronie znajduje się dokumentacja do projektu Smart Campus.
 
-Ostatnia aktualizacja: 20.04.2026
+Ostatnia aktualizacja: 27.04.2026
 
 # Redaktorzy dokumentacji
 * @Bartlas05
@@ -119,7 +119,7 @@ function App() {
 
 ## Dodawanie ikonek do projektu
 
-W pliku __src/global/icons/fontsAwesomeExport.js__ znajduje się logika odpowiedzialna za importowanie ikonek z biblioteki i eksportowanie ich do projektu. 
+W pliku __src/global/icons/index.js__ znajduje się logika odpowiedzialna za re-importowanie ikonek z innych plików z folderu icons i eksportowanie ich do projektu. 
 
 Zawartość pliku:
 
@@ -181,3 +181,8 @@ Użycie:
 <FontAwesomeIcon icon={Icons.faTwitter} />
 ```
 
+---
+
+### Znaczenie pliku index.js w __src/global/icons__
+
+Vite automatycznie załaduje index.js z katalogu icons i re-exportuje wszystko z _fontsAwesomeExport.js_ lub innych plików które będą znajdować się w index.js w folderze _icons_.
