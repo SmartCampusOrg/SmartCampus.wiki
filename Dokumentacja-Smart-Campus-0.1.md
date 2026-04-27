@@ -80,7 +80,7 @@ Przy wepełnianiu [Release](https://github.com/SmartCampusOrg/SmartCampus/releas
 - pierwsza zmiana
 ```
 
-# Font Awesome
+# 🚩 Font Awesome
 
 W projekcie Smart Campus korzystamy z [Font Awesome](https://fontawesome.com/)
 
@@ -91,4 +91,28 @@ W projekcie Smart Campus korzystamy z [Font Awesome](https://fontawesome.com/)
 
 ```bash
 npm install @fortawesome/fontawesome-svg-core @fortawesome/free-solid-svg-icons @fortawesome/free-regular-svg-icons @fortawesome/free-brands-svg-icons @fortawesome/react-fontawesome
+```
+* **fontawesome-svg-core** → silnik
+* **free-*-svg-icons** → paczki ikon
+* **react-fontawesome** → komponent React
 
+3. Import ikon
+
+```jsx
+import { faUser } from '@fortawesome/free-solid-svg-icons'
+```
+
+4. Użycie w komponencie React
+
+```jsx
+import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
+import { faUser } from '@fortawesome/free-solid-svg-icons'
+
+function App() {
+  return (
+    <div>
+      <FontAwesomeIcon icon={faUser} />
+    </div>
+  )
+}
+```
