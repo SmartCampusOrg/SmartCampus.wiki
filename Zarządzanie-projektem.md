@@ -2,7 +2,7 @@
 
 Do śledzenia prac używamy **GitHub Projects** w którym zapisujemy każde zadanie, bug lub pomysł który trafia jako Issue lub draft card.
 
-## Zasada działania tablicy To Do w repozytorium [Zarządzanie projektem]
+## Zasada działania tablicy [To Do](https://github.com/orgs/SmartCampusOrg/projects/7) w repozytorium [zarzadzanie-projektem](https://github.com/SmartCampusOrg/zarzadzanie-projektem)
 
 <img width="auto" height="auto" alt="github_kanban_polski" src="https://github.com/user-attachments/assets/5a204895-5e99-4ce3-bd26-6ca2ae67aef6" />
 
