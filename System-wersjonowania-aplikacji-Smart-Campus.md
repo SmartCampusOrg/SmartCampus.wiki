@@ -1,6 +1,4 @@
-# Ostateczny System Wersjonowania - Smart Campus (Wersja v7)
-
-Upraszczamy wszystko do perfekcji! Usunąłem daty i godziny, aby nie komplikować niepotrzebnie procesu (pamiętając, że Git i tak sam trzyma czas każdego zapisu). Zostawiamy czysty, uporządkowany system oparty na numerach i literkach, a w gałęziach używamy słówka "upcoming".
+# System Wersjonowania Smart Campus (Wersja v7)
 
 ## 1. Nazewnictwo Wersji (Format X.Y.Z)
 
